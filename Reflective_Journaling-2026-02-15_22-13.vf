@@ -1,0 +1,2952 @@
+{
+  "version": {
+    "_version": 13.07,
+    "autoSaveFromRestore": false,
+    "canvasTemplates": [],
+    "components": [],
+    "creatorID": 1946054,
+    "manualSave": false,
+    "model": {},
+    "name": "Initial Version",
+    "platformData": {
+      "slots": [],
+      "intents": [
+        {
+          "key": "None",
+          "name": "None",
+          "slots": [],
+          "inputs": [],
+          "noteID": null
+        },
+        {
+          "key": "6797c2110cfd6c00ccbedd9f",
+          "name": "No",
+          "slots": [],
+          "inputs": [
+            {
+              "text": "I'm good",
+              "slots": []
+            },
+            {
+              "text": "Nope",
+              "slots": []
+            },
+            {
+              "text": "I think I'm good thanks",
+              "slots": []
+            },
+            {
+              "text": "Definitely not",
+              "slots": []
+            },
+            {
+              "text": "Nope",
+              "slots": []
+            },
+            {
+              "text": "Under no circumstances",
+              "slots": []
+            },
+            {
+              "text": "Not at all",
+              "slots": []
+            },
+            {
+              "text": "Nope, not at all",
+              "slots": []
+            },
+            {
+              "text": "No way",
+              "slots": []
+            },
+            {
+              "text": "By no means",
+              "slots": []
+            },
+            {
+              "text": "Not in the slightest",
+              "slots": []
+            },
+            {
+              "text": "No chance",
+              "slots": []
+            },
+            {
+              "text": "Absolutely not",
+              "slots": []
+            },
+            {
+              "text": "Not at all",
+              "slots": []
+            },
+            {
+              "text": "Negative",
+              "slots": []
+            },
+            {
+              "text": "Sorry, no",
+              "slots": []
+            },
+            {
+              "text": "Definitely not",
+              "slots": []
+            },
+            {
+              "text": "That's wrong",
+              "slots": []
+            },
+            {
+              "text": "Incorrect",
+              "slots": []
+            },
+            {
+              "text": "Nope",
+              "slots": []
+            },
+            {
+              "text": "No",
+              "slots": []
+            }
+          ],
+          "noteID": "dbhfp0n08",
+          "description": "Trigger this intent then the user responds negatively"
+        },
+        {
+          "key": "6797c2660cfd6c00ccbeddd1",
+          "name": "Yes",
+          "slots": [],
+          "inputs": [
+            {
+              "text": "Definitely",
+              "slots": []
+            },
+            {
+              "text": "Indeed",
+              "slots": []
+            },
+            {
+              "text": "Of course",
+              "slots": []
+            },
+            {
+              "text": "Certainly",
+              "slots": []
+            },
+            {
+              "text": "Without question",
+              "slots": []
+            },
+            {
+              "text": "Sure",
+              "slots": []
+            },
+            {
+              "text": "Definitely",
+              "slots": []
+            },
+            {
+              "text": "You bet",
+              "slots": []
+            },
+            {
+              "text": "Without a doubt",
+              "slots": []
+            },
+            {
+              "text": "By all means",
+              "slots": []
+            },
+            {
+              "text": "Agreed",
+              "slots": []
+            },
+            {
+              "text": "Absolutely",
+              "slots": []
+            },
+            {
+              "text": "That's correct",
+              "slots": []
+            },
+            {
+              "text": "Indeed",
+              "slots": []
+            },
+            {
+              "text": "Affirmative",
+              "slots": []
+            },
+            {
+              "text": "You are right",
+              "slots": []
+            },
+            {
+              "text": "Correct",
+              "slots": []
+            },
+            {
+              "text": "Yep",
+              "slots": []
+            },
+            {
+              "text": "Yes",
+              "slots": []
+            }
+          ],
+          "noteID": "dbhfq0n42",
+          "description": "Trigger this intent when the user responds positively."
+        }
+      ],
+      "settings": {
+        "restart": true,
+        "repeat": 100,
+        "locales": [
+          "en-US"
+        ],
+        "globalNoMatch": {
+          "type": "static",
+          "prompt": {
+            "content": [
+              {
+                "children": [
+                  {
+                    "text": "Sorry, I didn’t get that. Please try again."
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        "messageDelay": {
+          "durationMilliseconds": 0
+        },
+        "defaultVoice": "elevenlabs:eleven_turbo_v2_5:ZF6FPAbjXT4488VcRRnw",
+        "deepgramASR": {
+          "silenceWaitMS": 10,
+          "punctuationWaitMS": 200,
+          "partialWaitMS": 1000,
+          "interruptionWaitWords": 1,
+          "audioCue": null
+        }
+      },
+      "publishing": {
+        "avatar": "https://cdn.voiceflow.com/assets/logo.png",
+        "color": "#397DFF",
+        "description": "Hi, how can I help you today?",
+        "feedback": false,
+        "image": "https://cdn.voiceflow.com/assets/logo.png",
+        "persistence": "localStorage",
+        "position": "right",
+        "spacing": {
+          "side": 24,
+          "bottom": 24
+        },
+        "title": "Your AI agent",
+        "watermark": true,
+        "audioInterface": true
+      },
+      "platform": "webchat"
+    },
+    "programResources": {
+      "flows": {},
+      "agents": {},
+      "prompts": {},
+      "apiTools": {},
+      "messages": {
+        "699270178409b8623e4920cd": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Welcome to the Journaling Discovery Lab.\n\nToday,  I’m going to show you three different journal entries written by a student named Alex after a difficult lecture. "
+                        },
+                        {
+                          "fontWeight": "700",
+                          "text": "Your goal is to compare them and 'invent' a set of names for the three key ingredients that make the best entry more useful than the others."
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "6992711e8409b8623e492119": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "fontWeight": "700",
+                          "text": "Case 1: The To-do list"
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "\"Today in Psychology, we covered the 'Information Processing Model.' I took three pages of notes on sensory memory and working memory. After class, I went to the tutoring center to pick up a handout, and then I headed to work for my four-hour shift.\""
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": 10000
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "699272458409b8623e492183": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "fontWeight": "700",
+                          "text": "Case 2: The Self Check-in"
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "\"The lecture on memory was really frustrating. I realized during the quiz that I can explain sensory memory, but I totally mixed up working memory and long-term memory. I felt pretty overwhelmed because I thought I understood the reading, but the quiz showed me I didn't actually grasp the differences.\""
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "699272d78409b8623e4921dd": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "fontWeight": "700",
+                          "text": "Case 3: The Growth Engine"
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": ""
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "\"I struggled with the memory lecture today. While I knew the definitions from the reading, the quiz showed me I can't apply the 'Information Processing Model' to real-life examples. I felt overwhelmed, so I’ve decided that for the next chapter, I’m going to create my own real-world examples for each term before the quiz. I also scheduled a 15-minute meeting with the professor for Tuesday to check my examples.\""
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "699274248409b8623e492230": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": "Take a look at Case 3 one more time. It is built using three specific 'ingredients' or layers. Case 1 only has one of these layers, and Case 2 has two.\n\nYour Task: If you had to give a unique name to each of these three layers to explain them to another student, what would you call them?\n\nType your names for the three layers below (use comma to seperate each name). "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": 30000
+                },
+                "condition": null
+              }
+            ]
+          }
+        },
+        "699288278409b8623e492561": {
+          "variants": {
+            "default:en-us": [
+              {
+                "data": {
+                  "text": [
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        },
+                        {
+                          "text": "{ai_feedback}"
+                        },
+                        {
+                          "text": " "
+                        }
+                      ]
+                    }
+                  ],
+                  "delay": null
+                },
+                "condition": null
+              }
+            ]
+          }
+        }
+      },
+      "globalPrompts": null,
+      "integrationTools": {},
+      "mcpIntegrationTools": {}
+    },
+    "prototype": {
+      "type": "chat",
+      "data": {
+        "name": "Reflective Journaling",
+        "locales": [
+          "en-US"
+        ]
+      },
+      "model": {
+        "intents": [],
+        "slots": []
+      },
+      "context": {
+        "stack": [
+          {
+            "diagramID": "64dbb6696a8fab0013dba194",
+            "storage": {},
+            "variables": {}
+          }
+        ],
+        "variables": {}
+      },
+      "surveyorContext": {
+        "platform": "webchat",
+        "slotsMap": {},
+        "extraSlots": [],
+        "cmsEntities": {},
+        "extraIntents": [],
+        "cmsVariables": {
+          "sessions": {
+            "isSystem": true,
+            "description": "The number of times a particular user has opened the app.",
+            "defaultValue": null
+          },
+          "user_id": {
+            "isSystem": true,
+            "description": "The user's unique ID.",
+            "defaultValue": null
+          },
+          "timestamp": {
+            "isSystem": true,
+            "description": "UNIX timestamp (number of seconds since January 1st, 1970 at UTC).",
+            "defaultValue": null
+          },
+          "platform": {
+            "isSystem": true,
+            "description": "The platform your agent is running on (e.g. \"voiceflow\").",
+            "defaultValue": null
+          },
+          "locale": {
+            "isSystem": true,
+            "description": "The locale of the user (eg. en-US, en-CA, it-IT, fr-FR, ...).",
+            "defaultValue": null
+          },
+          "intent_confidence": {
+            "isSystem": true,
+            "description": "The confidence interval (measured as a value from 0 to 100) for the most recently matched intent.",
+            "defaultValue": null
+          },
+          "last_response": {
+            "isSystem": true,
+            "description": "The agent's last response (text/speak) in a string.",
+            "defaultValue": null
+          },
+          "last_event": {
+            "isSystem": true,
+            "description": "The object containing the last event that the user client has triggered.",
+            "defaultValue": null
+          },
+          "last_utterance": {
+            "isSystem": true,
+            "description": "The user's last utterance in a text string.",
+            "defaultValue": null
+          },
+          "vf_memory": {
+            "isSystem": true,
+            "description": "Last 10 user inputs and agent responses in a string (e.g. \"agent: How can i help?\"\nuser: What's the weather today?).",
+            "defaultValue": null
+          },
+          "vf_date": {
+            "isSystem": true,
+            "description": "Current date in the format \"Jan 1, 2025\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_time": {
+            "isSystem": true,
+            "description": "Current time in the format \"16:37\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_day": {
+            "isSystem": true,
+            "description": "Current day of month in the format \"1\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_month": {
+            "isSystem": true,
+            "description": "Current month in the format \"January\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_year": {
+            "isSystem": true,
+            "description": "Current year in the format \"2025\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_now": {
+            "isSystem": true,
+            "description": "Current date and time in the format \"Jan 1, 2025, 16:37\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_user_timezone": {
+            "isSystem": true,
+            "description": "The user's timezone in the format \"America/Toronto\", if available. Defaults to the project timezone.",
+            "defaultValue": null
+          },
+          "vf_weekday": {
+            "isSystem": true,
+            "description": "Current day of week in the format \"Monday\". You can modify the timezone in project settings.",
+            "defaultValue": null
+          },
+          "vf_transcript_id": {
+            "isSystem": true,
+            "description": "The transcript ID of the current conversation. Only available if transcripts are enabled.",
+            "defaultValue": null
+          },
+          "ai_feedback": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "",
+            "defaultValue": null
+          },
+          "student_answer": {
+            "isArray": false,
+            "isSystem": false,
+            "datatype": "any",
+            "description": "",
+            "defaultValue": null
+          }
+        },
+        "usedIntentsSet": [],
+        "functionDefinitions": {},
+        "referencedAgentsIDs": [],
+        "referencedPromptIDs": [],
+        "referencedAPIToolIDs": [],
+        "referencedResponseIDs": [
+          "699270178409b8623e4920cd",
+          "6992711e8409b8623e492119",
+          "699272458409b8623e492183",
+          "699272d78409b8623e4921dd",
+          "699274248409b8623e492230",
+          "699288278409b8623e492561"
+        ],
+        "referencedIntegrationToolIDs": [],
+        "referencedMCPIntegrationToolIDs": []
+      },
+      "settings": {},
+      "platform": "webchat"
+    },
+    "settings": {
+      "voice": {
+        "stt": {
+          "provider": "deepgram",
+          "model": "flux",
+          "locale": "en",
+          "punctuationWaitMS": 200,
+          "partialWaitMS": 1000,
+          "silenceWaitMS": 10,
+          "interruptionWaitWords": 1
+        },
+        "tts": {
+          "provider": "elevenlabs",
+          "voice": "ZF6FPAbjXT4488VcRRnw",
+          "model": "eleven_turbo_v2_5",
+          "settings": {}
+        },
+        "failureMessage": "We’re sorry, but the call cannot be completed at this time. Please try again later.",
+        "hasCallRecording": true,
+        "audioSync": false
+      },
+      "widget": {
+        "type": "chat",
+        "chat": {
+          "renderMode": "widget",
+          "headerImage": {
+            "enabled": true
+          },
+          "agentImage": {
+            "enabled": false
+          },
+          "banner": {
+            "title": "Your AI agent",
+            "description": "How can I help you today?",
+            "enabled": true
+          },
+          "placeholderText": "Message...",
+          "disclaimer": {
+            "enabled": false,
+            "title": "Privacy notice",
+            "description": "Before we can proceed with your conversation, we kindly ask you to review and accept our privacy policy, outlining how we handle and protect your personal information throughout our services.",
+            "primaryButtonText": "Submit",
+            "secondaryButtonText": "Privacy policy",
+            "secondaryButtonURL": ""
+          },
+          "aiDisclaimer": {
+            "text": "Generated by AI, double-check for accuracy.",
+            "enabled": false
+          },
+          "handoffToAgentImageURL": "",
+          "voiceInput": true,
+          "voiceOutput": true,
+          "voiceMode": true
+        },
+        "voice": {
+          "renderMode": "full",
+          "content": {
+            "talkingText": "Talk to interrupt",
+            "endButtonText": "End",
+            "listeningText": "Listening...",
+            "startButtonText": "Start a call",
+            "callToActionText": "How can I help you?"
+          }
+        },
+        "common": {
+          "sideSpacing": "20",
+          "bottomSpacing": "20",
+          "position": "right",
+          "fontFamily": "UCity Pro",
+          "primaryColor": {
+            "color": "#397DFF",
+            "palette": {
+              "50": "#E7F5FD",
+              "100": "#C6E4FB",
+              "200": "#A2D2FA",
+              "300": "#87BFFB",
+              "400": "#659FFD",
+              "500": "#397DFF",
+              "600": "#2F68DB",
+              "700": "#264EB4",
+              "800": "#1C368E",
+              "900": "#0F1E61"
+            }
+          },
+          "poweredBy": true,
+          "launcher": {
+            "type": "both",
+            "text": "Test your agent"
+          },
+          "footerLink": {
+            "enabled": false
+          },
+          "persistence": "localStorage"
+        },
+        "security": {
+          "approvedDomains": {
+            "enabled": false,
+            "domains": ""
+          },
+          "disableTranscript": false
+        }
+      },
+      "memory": {
+        "turns": 25
+      },
+      "session": {
+        "idleTimeout": {
+          "enabled": true,
+          "timeoutMs": 86400000
+        }
+      },
+      "llmFallback": {
+        "models": {
+          "open-ai": {
+            "*": {
+              "provider": "anthropic",
+              "model": "claude-4-sonnet"
+            }
+          },
+          "anthropic": {
+            "*": {
+              "provider": "open-ai",
+              "model": "gpt-4.1-2025-04-14"
+            }
+          },
+          "groq": {
+            "*": {
+              "provider": "anthropic",
+              "model": "claude-4-sonnet"
+            }
+          },
+          "google": {
+            "*": {
+              "provider": "anthropic",
+              "model": "claude-4-sonnet"
+            }
+          }
+        }
+      },
+      "intentClassification": {
+        "type": "rag",
+        "params": {
+          "model": "claude-3.5-haiku",
+          "temperature": 0.1
+        },
+        "promptWrapper": null
+      },
+      "llm": {
+        "priorityProcessing": false
+      },
+      "globalNoMatch": {
+        "type": "static",
+        "prompt": [
+          {
+            "text": [
+              "Sorry, I didn’t get that. Please try again."
+            ]
+          }
+        ]
+      }
+    },
+    "topics": [
+      {
+        "type": "DIAGRAM",
+        "sourceID": "64dbb6696a8fab0013dba194"
+      }
+    ],
+    "variables": [
+      "sessions",
+      "user_id",
+      "timestamp",
+      "platform",
+      "locale",
+      "intent_confidence",
+      "last_response",
+      "last_event",
+      "last_utterance",
+      "vf_memory",
+      "vf_date",
+      "vf_time",
+      "vf_day",
+      "vf_month",
+      "vf_year",
+      "vf_now",
+      "vf_user_timezone",
+      "vf_weekday",
+      "vf_transcript_id",
+      "ai_feedback",
+      "student_answer"
+    ],
+    "_id": "699219e08409b8623e49107b",
+    "updatedAt": "2026-02-16T03:08:40.175Z",
+    "publishedAt": "2024-09-27T16:54:27.996Z",
+    "domains": [
+      {
+        "id": "cla06iyr900b206pkh8d4ap8n",
+        "name": "Home",
+        "live": true,
+        "topicIDs": [
+          "64dbb6696a8fab0013dba194"
+        ],
+        "rootDiagramID": "64dbb6696a8fab0013dba194",
+        "updatedBy": 1946054,
+        "updatedAt": "2026-02-15T19:09:20.958Z"
+      }
+    ],
+    "projectID": "699219e08409b8623e49107a",
+    "rootDiagramID": "64dbb6696a8fab0013dba194",
+    "templateDiagramID": "64dbb6696a8fab0013dba195"
+  },
+  "diagrams": {
+    "64dbb6696a8fab0013dba195": {
+      "name": "Template Diagram",
+      "type": "TEMPLATE",
+      "zoom": 100,
+      "nodes": {},
+      "offsetX": 0,
+      "offsetY": 0,
+      "modified": 1701833501,
+      "creatorID": 1946054,
+      "variables": [],
+      "menuItems": [],
+      "_id": "699219e08409b8623e49107d",
+      "diagramID": "64dbb6696a8fab0013dba195",
+      "versionID": "699219e08409b8623e49107b"
+    },
+    "64dbb6696a8fab0013dba194": {
+      "name": "ROOT",
+      "type": "TOPIC",
+      "zoom": 136.13116646151994,
+      "nodes": {
+        "start00000000000000000000": {
+          "type": "start",
+          "data": {
+            "name": "Start",
+            "color": "#56b365",
+            "steps": [],
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": "69926ebd8b67f4066360ab7d",
+                  "id": "6032afcf359e8c14c06c0319",
+                  "data": {}
+                }
+              },
+              "dynamic": []
+            },
+            "label": "Start"
+          },
+          "nodeID": "start00000000000000000000",
+          "coords": [
+            -351.6816735414138,
+            136.63119334963568
+          ]
+        },
+        "69926ebd8b67f4066360ab7b": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "699271018b67f4066360ab92",
+                  "id": "69926ebd8b67f4066360ab7c",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          135.64,
+                          434.99
+                        ]
+                      },
+                      {
+                        "point": [
+                          260.08,
+                          434.99
+                        ]
+                      },
+                      {
+                        "point": [
+                          260.08,
+                          -98.09
+                        ]
+                      },
+                      {
+                        "point": [
+                          384.52,
+                          -98.09
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "699270178409b8623e4920cd"
+          },
+          "nodeID": "69926ebd8b67f4066360ab7b"
+        },
+        "69926ebd8b67f4066360ab7d": {
+          "type": "block",
+          "data": {
+            "name": "Introduction",
+            "steps": [
+              "6992715c8b67f4066360ab99",
+              "69926ebd8b67f4066360ab7b"
+            ],
+            "color": ""
+          },
+          "nodeID": "69926ebd8b67f4066360ab7d",
+          "coords": [
+            -30.362971941695648,
+            43.06320740172447
+          ]
+        },
+        "699271018b67f4066360ab90": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "699271018b67f4066360ab91"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "6992711e8409b8623e492119"
+          },
+          "nodeID": "699271018b67f4066360ab90"
+        },
+        "699271018b67f4066360ab92": {
+          "type": "block",
+          "data": {
+            "name": "Three Cases",
+            "steps": [
+              "699271018b67f4066360ab90",
+              "699272218b67f4066360ab9e",
+              "699272338b67f4066360aba3"
+            ],
+            "color": ""
+          },
+          "nodeID": "699271018b67f4066360ab92",
+          "coords": [
+            548.041274813967,
+            -133.90943294088208
+          ]
+        },
+        "6992715c8b67f4066360ab99": {
+          "type": "visual",
+          "data": {
+            "name": "Visuals",
+            "image": "https://cm4-production-assets.s3.amazonaws.com/1771205110681-5-journaling-exercises-1-1.jpeg",
+            "visualType": "image",
+            "canvasVisibility": "full",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "6992715c8b67f4066360ab9a"
+                }
+              },
+              "dynamic": []
+            },
+            "dimensions": {
+              "width": 1024,
+              "height": 683
+            },
+            "frameType": "AUTO"
+          },
+          "nodeID": "6992715c8b67f4066360ab99"
+        },
+        "699272218b67f4066360ab9e": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": null,
+                  "id": "699272218b67f4066360ab9f"
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "699272458409b8623e492183"
+          },
+          "nodeID": "699272218b67f4066360ab9e"
+        },
+        "699272338b67f4066360aba3": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "699273a28b67f4066360abaa",
+                  "id": "699272338b67f4066360aba4",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          714.04,
+                          591.59
+                        ]
+                      },
+                      {
+                        "point": [
+                          836.23,
+                          591.59
+                        ]
+                      },
+                      {
+                        "point": [
+                          836.23,
+                          -48.92
+                        ]
+                      },
+                      {
+                        "point": [
+                          958.41,
+                          -48.92
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "699272d78409b8623e4921dd"
+          },
+          "nodeID": "699272338b67f4066360aba3"
+        },
+        "699273a28b67f4066360abaa": {
+          "type": "block",
+          "data": {
+            "name": "Invention Time",
+            "steps": [
+              "699274098b67f4066360abd4"
+            ],
+            "color": "",
+            "triggers": []
+          },
+          "nodeID": "699273a28b67f4066360abaa",
+          "coords": [
+            1124.6620178222656,
+            -75.91751098632812
+          ]
+        },
+        "699277988b67f4066360abda": {
+          "type": "api-v2",
+          "data": {
+            "name": "",
+            "url": [
+              {
+                "text": [
+                  "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key=AIzaSyC48W9_tuYvDRpTRPEV-sHucL91PYa4cLI"
+                ]
+              }
+            ],
+            "headers": [],
+            "httpMethod": "post",
+            "queryParameters": [],
+            "responseMappings": [
+              {
+                "id": "cmloiniin03ck3988fjay6uc3",
+                "path": "response.candidates[0].content.parts[0].text",
+                "variableID": "69927e038409b8623e4923e1"
+              }
+            ],
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "6992881a8b67f4066360ac2d",
+                  "id": "699277988b67f4066360abdb",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "body": {
+              "type": "raw-input",
+              "contentType": "json",
+              "content": [
+                "{\n  \"contents\": [{\n    \"parts\": [{\n      \"text\": \"You are an expert educational assistant evaluating a student's 'invented names' for three journaling layers: 1. Facts, 2. Feelings, 3. Action. \\n\\nSTUDENT ANSWER: {student_answer}\\n\\nCRITERIA FOR A RIGHT ANSWER:\\n- The student must provide three distinct names or categories.\\n- The names should reflect the progression from objective facts to subjective feelings to future growth/action.\\n\\nCRITERIA FOR A WRONG ANSWER:\\n- If the answer is irrelevant (e.g., 'I don't know', 'hi', or random text).\\n- If the answer only identifies 1 or 2 layers.\\n- If the names do not match the context of the 3 Cases.\\n\\nFEEDBACK TASK:\\n- If CORRECT: Provide a 2-sentence encouraging response validating their names.\\n- If INCORRECT: Do NOT validate the answer. Instead, gently explain that a 'Growth Engine' (Case 3) requires all three layers—Facts, Feelings, and Action—and ask them to look at the cases again.\"\n    }]\n  }]\n}"
+              ]
+            }
+          },
+          "nodeID": "699277988b67f4066360abda"
+        },
+        "699274098b67f4066360abd4": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "messageID": "699274248409b8623e492230",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "",
+                  "target": "6992804f8b67f4066360ac0f",
+                  "id": "699274098b67f4066360abd5",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          1290.66,
+                          131.58
+                        ]
+                      },
+                      {
+                        "point": [
+                          1457.1,
+                          131.58
+                        ]
+                      },
+                      {
+                        "point": [
+                          1457.1,
+                          615.58
+                        ]
+                      },
+                      {
+                        "point": [
+                          1623.53,
+                          615.58
+                        ],
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "699274098b67f4066360abd4"
+        },
+        "69927ed08b67f4066360ac03": {
+          "type": "block",
+          "data": {
+            "name": "Feedback",
+            "steps": [
+              "699277988b67f4066360abda"
+            ],
+            "color": ""
+          },
+          "nodeID": "69927ed08b67f4066360ac03",
+          "coords": [
+            1905.6077099897554,
+            832.6583802654552
+          ]
+        },
+        "6992804f8b67f4066360ac0d": {
+          "type": "capture-v3",
+          "data": {
+            "name": "Capture",
+            "capture": {
+              "type": "user-reply",
+              "variableID": "69927eba8409b8623e4923eb"
+            },
+            "listenForOtherTriggers": false,
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "69927ed08b67f4066360ac03",
+                  "id": "6992804f8b67f4066360ac0e",
+                  "data": {
+                    "points": [
+                      {
+                        "point": [
+                          1954.53,
+                          675.08
+                        ]
+                      },
+                      {
+                        "point": [
+                          1978.53,
+                          675.08
+                        ]
+                      },
+                      {
+                        "point": [
+                          1978.53,
+                          753.87
+                        ]
+                      },
+                      {
+                        "point": [
+                          1905.61,
+                          753.87
+                        ]
+                      },
+                      {
+                        "point": [
+                          1905.61,
+                          832.66
+                        ],
+                        "toTop": true,
+                        "allowedToTop": true
+                      }
+                    ]
+                  }
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "6992804f8b67f4066360ac0d",
+          "coords": [
+            0,
+            0
+          ]
+        },
+        "6992804f8b67f4066360ac0f": {
+          "type": "block",
+          "data": {
+            "name": "Input",
+            "steps": [
+              "6992804f8b67f4066360ac0d"
+            ],
+            "color": ""
+          },
+          "nodeID": "6992804f8b67f4066360ac0f",
+          "coords": [
+            1788.5318495090567,
+            588.5846350802842
+          ]
+        },
+        "6992881a8b67f4066360ac2b": {
+          "type": "message",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {
+                "next": {
+                  "type": "next",
+                  "target": "69928a058b67f4066360ac34",
+                  "id": "6992881a8b67f4066360ac2c",
+                  "data": {}
+                }
+              },
+              "builtIn": {},
+              "dynamic": []
+            },
+            "messageID": "699288278409b8623e492561"
+          },
+          "nodeID": "6992881a8b67f4066360ac2b"
+        },
+        "6992881a8b67f4066360ac2d": {
+          "type": "block",
+          "data": {
+            "name": "Output",
+            "steps": [
+              "6992881a8b67f4066360ac2b"
+            ],
+            "color": ""
+          },
+          "nodeID": "6992881a8b67f4066360ac2d",
+          "coords": [
+            2304.982452392578,
+            860.533447265625
+          ]
+        },
+        "69928a058b67f4066360ac34": {
+          "type": "exit",
+          "data": {
+            "name": "",
+            "portsV2": {
+              "byKey": {},
+              "builtIn": {},
+              "dynamic": []
+            }
+          },
+          "nodeID": "69928a058b67f4066360ac34"
+        },
+        "69928a058b67f4066360ac35": {
+          "type": "block",
+          "data": {
+            "name": "Ending",
+            "steps": [
+              "69928a058b67f4066360ac34"
+            ],
+            "color": ""
+          },
+          "nodeID": "69928a058b67f4066360ac35",
+          "coords": [
+            2667.2816467285156,
+            1149.1471862792969
+          ]
+        }
+      },
+      "offsetX": 841.3453388331311,
+      "offsetY": 190.69504532029146,
+      "modified": 1701833501,
+      "creatorID": 1946054,
+      "variables": [],
+      "menuItems": [
+        {
+          "type": "NODE",
+          "sourceID": "start00000000000000000000"
+        }
+      ],
+      "menuNodeIDs": [],
+      "intentStepIDs": [],
+      "_id": "699219e08409b8623e49107e",
+      "diagramID": "64dbb6696a8fab0013dba194",
+      "versionID": "699219e08409b8623e49107b"
+    }
+  },
+  "flows": [],
+  "entities": [],
+  "entityVariants": [],
+  "intents": [
+    {
+      "id": "None",
+      "name": "None",
+      "createdByID": 1946054,
+      "folderID": null,
+      "description": null,
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedd9f",
+      "name": "No",
+      "createdByID": 1946054,
+      "folderID": null,
+      "description": "Trigger this intent then the user responds negatively",
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd1",
+      "name": "Yes",
+      "createdByID": 1946054,
+      "folderID": null,
+      "description": "Trigger this intent when the user responds positively.",
+      "automaticReprompt": false,
+      "entityOrder": [],
+      "automaticRepromptSettings": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    }
+  ],
+  "utterances": [
+    {
+      "id": "6797c2110cfd6c00ccbedda0",
+      "text": [
+        {
+          "text": [
+            "I'm good"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda1",
+      "text": [
+        {
+          "text": [
+            "Nope"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda2",
+      "text": [
+        {
+          "text": [
+            "I think I'm good thanks"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda3",
+      "text": [
+        {
+          "text": [
+            "Definitely not"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda4",
+      "text": [
+        {
+          "text": [
+            "Nope"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda5",
+      "text": [
+        {
+          "text": [
+            "Under no circumstances"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda6",
+      "text": [
+        {
+          "text": [
+            "Not at all"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda7",
+      "text": [
+        {
+          "text": [
+            "Nope, not at all"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda8",
+      "text": [
+        {
+          "text": [
+            "No way"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbedda9",
+      "text": [
+        {
+          "text": [
+            "By no means"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddaa",
+      "text": [
+        {
+          "text": [
+            "Not in the slightest"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddab",
+      "text": [
+        {
+          "text": [
+            "No chance"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddac",
+      "text": [
+        {
+          "text": [
+            "Absolutely not"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddad",
+      "text": [
+        {
+          "text": [
+            "Not at all"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddae",
+      "text": [
+        {
+          "text": [
+            "Negative"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddaf",
+      "text": [
+        {
+          "text": [
+            "Sorry, no"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb0",
+      "text": [
+        {
+          "text": [
+            "Definitely not"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb1",
+      "text": [
+        {
+          "text": [
+            "That's wrong"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb2",
+      "text": [
+        {
+          "text": [
+            "Incorrect"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb3",
+      "text": [
+        {
+          "text": [
+            "Nope"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2110cfd6c00ccbeddb4",
+      "text": [
+        {
+          "text": [
+            "No"
+          ]
+        }
+      ],
+      "intentID": "6797c2110cfd6c00ccbedd9f",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd2",
+      "text": [
+        {
+          "text": [
+            "Definitely"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd3",
+      "text": [
+        {
+          "text": [
+            "Indeed"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd4",
+      "text": [
+        {
+          "text": [
+            "Of course"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd5",
+      "text": [
+        {
+          "text": [
+            "Certainly"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd6",
+      "text": [
+        {
+          "text": [
+            "Without question"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd7",
+      "text": [
+        {
+          "text": [
+            "Sure"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd8",
+      "text": [
+        {
+          "text": [
+            "Definitely"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddd9",
+      "text": [
+        {
+          "text": [
+            "You bet"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddda",
+      "text": [
+        {
+          "text": [
+            "Without a doubt"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddb",
+      "text": [
+        {
+          "text": [
+            "By all means"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddc",
+      "text": [
+        {
+          "text": [
+            "Agreed"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddd",
+      "text": [
+        {
+          "text": [
+            "Absolutely"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbeddde",
+      "text": [
+        {
+          "text": [
+            "That's correct"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedddf",
+      "text": [
+        {
+          "text": [
+            "Indeed"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedde0",
+      "text": [
+        {
+          "text": [
+            "Affirmative"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c2660cfd6c00ccbedde1",
+      "text": [
+        {
+          "text": [
+            "You are right"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c3060cfd6c00ccbede5c",
+      "text": [
+        {
+          "text": [
+            "Correct"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c3080cfd6c00ccbede5d",
+      "text": [
+        {
+          "text": [
+            "Yep"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    },
+    {
+      "id": "6797c3090cfd6c00ccbede5e",
+      "text": [
+        {
+          "text": [
+            "Yes"
+          ]
+        }
+      ],
+      "intentID": "6797c2660cfd6c00ccbeddd1",
+      "language": "en-us",
+      "createdAt": "2026-02-15T19:09:21.000Z"
+    }
+  ],
+  "requiredEntities": [],
+  "folders": [],
+  "responses": [
+    {
+      "id": "69926bdf8409b8623e491fcb",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T00:59:11.000Z",
+      "updatedAt": "2026-02-16T00:59:14.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "69926cdd8409b8623e49202b",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:03:26.000Z",
+      "updatedAt": "2026-02-16T01:03:27.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "69926eab8409b8623e492066",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:11:08.000Z",
+      "updatedAt": "2026-02-16T01:11:12.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "699270178409b8623e4920cd",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:17:12.000Z",
+      "updatedAt": "2026-02-16T01:17:17.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "6992711e8409b8623e492119",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:21:35.000Z",
+      "updatedAt": "2026-02-16T01:21:42.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "699272458409b8623e492183",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:26:29.000Z",
+      "updatedAt": "2026-02-16T01:26:42.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "699272d78409b8623e4921dd",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:28:55.000Z",
+      "updatedAt": "2026-02-16T01:29:16.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "699274248409b8623e492230",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T01:34:29.000Z",
+      "updatedAt": "2026-02-16T01:35:17.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "69927eac8409b8623e4923e5",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T02:19:25.000Z",
+      "updatedAt": "2026-02-16T02:19:34.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "699288278409b8623e492561",
+      "name": "",
+      "createdByID": 1946054,
+      "folderID": null,
+      "type": "message",
+      "draft": false,
+      "createdAt": "2026-02-16T02:59:51.000Z",
+      "updatedAt": "2026-02-16T03:00:10.000Z",
+      "updatedByID": 1946054
+    }
+  ],
+  "responseMessages": [
+    {
+      "id": "69926bdf8409b8623e491fcd",
+      "discriminatorID": "69926bdf8409b8623e491fcc",
+      "text": [
+        {
+          "text": [
+            ""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T00:59:11.000Z"
+    },
+    {
+      "id": "69926be28409b8623e491fd2",
+      "discriminatorID": "69926bdf8409b8623e491fcc",
+      "text": [
+        {
+          "text": [
+            ""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T00:59:14.000Z"
+    },
+    {
+      "id": "69926cdd8409b8623e49202d",
+      "discriminatorID": "69926cdd8409b8623e49202c",
+      "text": [
+        {
+          "text": [
+            ""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T01:03:26.000Z"
+    },
+    {
+      "id": "69926eab8409b8623e492068",
+      "discriminatorID": "69926eab8409b8623e492067",
+      "text": [
+        {
+          "text": [
+            ""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T01:11:08.000Z"
+    },
+    {
+      "id": "69926eaf8409b8623e492072",
+      "discriminatorID": "69926eab8409b8623e492067",
+      "text": [
+        {
+          "text": [
+            ""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T01:11:12.000Z"
+    },
+    {
+      "id": "699270178409b8623e4920cf",
+      "discriminatorID": "699270178409b8623e4920ce",
+      "text": [
+        {
+          "text": [
+            "Welcome to the Journaling Discovery Lab.\n\nToday,  I’m going to show you three different journal entries written by a student named Alex after a difficult lecture. ",
+            {
+              "text": [
+                "Your goal is to compare them and 'invent' a set of names for the three key ingredients that make the best entry more useful than the others."
+              ],
+              "attributes": {
+                "__type": "text",
+                "fontWeight": "700"
+              }
+            }
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T01:17:12.000Z"
+    },
+    {
+      "id": "6992711e8409b8623e49211b",
+      "discriminatorID": "6992711e8409b8623e49211a",
+      "text": [
+        {
+          "text": [
+            {
+              "text": [
+                "Case 1: The To-do list"
+              ],
+              "attributes": {
+                "__type": "text",
+                "fontWeight": "700"
+              }
+            }
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "text": [
+            "\"Today in Psychology, we covered the 'Information Processing Model.' I took three pages of notes on sensory memory and working memory. After class, I went to the tutoring center to pick up a handout, and then I headed to work for my four-hour shift.\""
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": 10000,
+      "createdAt": "2026-02-16T01:21:35.000Z"
+    },
+    {
+      "id": "699272458409b8623e492185",
+      "discriminatorID": "699272458409b8623e492184",
+      "text": [
+        {
+          "text": [
+            {
+              "text": [
+                "Case 2: The Self Check-in"
+              ],
+              "attributes": {
+                "__type": "text",
+                "fontWeight": "700"
+              }
+            }
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "text": [
+            "\"The lecture on memory was really frustrating. I realized during the quiz that I can explain sensory memory, but I totally mixed up working memory and long-term memory. I felt pretty overwhelmed because I thought I understood the reading, but the quiz showed me I didn't actually grasp the differences.\""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T01:26:29.000Z"
+    },
+    {
+      "id": "699272d78409b8623e4921df",
+      "discriminatorID": "699272d78409b8623e4921de",
+      "text": [
+        {
+          "text": [
+            {
+              "text": [
+                "Case 3: The Growth Engine"
+              ],
+              "attributes": {
+                "__type": "text",
+                "fontWeight": "700"
+              }
+            }
+          ]
+        },
+        {
+          "text": [
+            {
+              "text": [
+                ""
+              ]
+            }
+          ]
+        },
+        {
+          "text": [
+            "\"I struggled with the memory lecture today. While I knew the definitions from the reading, the quiz showed me I can't apply the 'Information Processing Model' to real-life examples. I felt overwhelmed, so I’ve decided that for the next chapter, I’m going to create my own real-world examples for each term before the quiz. I also scheduled a 15-minute meeting with the professor for Tuesday to check my examples.\""
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T01:28:55.000Z"
+    },
+    {
+      "id": "699274248409b8623e492232",
+      "discriminatorID": "699274248409b8623e492231",
+      "text": [
+        {
+          "text": [
+            "Take a look at Case 3 one more time. It is built using three specific 'ingredients' or layers. Case 1 only has one of these layers, and Case 2 has two.\n\nYour Task: If you had to give a unique name to each of these three layers to explain them to another student, what would you call them?\n\nType your names for the three layers below (use commas to seperate each name). "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": 30000,
+      "createdAt": "2026-02-16T01:34:29.000Z"
+    },
+    {
+      "id": "69927eac8409b8623e4923e7",
+      "discriminatorID": "69927eac8409b8623e4923e6",
+      "text": [
+        {
+          "text": [
+            "",
+            {
+              "variableID": "69927eba8409b8623e4923eb"
+            },
+            " "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T02:19:25.000Z"
+    },
+    {
+      "id": "699288278409b8623e492563",
+      "discriminatorID": "699288278409b8623e492562",
+      "text": [
+        {
+          "text": [
+            "",
+            {
+              "variableID": "69927e038409b8623e4923e1"
+            },
+            " "
+          ]
+        }
+      ],
+      "condition": null,
+      "delay": null,
+      "createdAt": "2026-02-16T02:59:51.000Z"
+    }
+  ],
+  "responseDiscriminators": [
+    {
+      "id": "69926bdf8409b8623e491fcc",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "69926bdf8409b8623e491fcb",
+      "variantOrder": [
+        "69926bdf8409b8623e491fcd",
+        "69926be28409b8623e491fd2"
+      ],
+      "createdAt": "2026-02-16T00:59:11.000Z"
+    },
+    {
+      "id": "69926cdd8409b8623e49202c",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "69926cdd8409b8623e49202b",
+      "variantOrder": [
+        "69926cdd8409b8623e49202d"
+      ],
+      "createdAt": "2026-02-16T01:03:26.000Z"
+    },
+    {
+      "id": "69926eab8409b8623e492067",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "69926eab8409b8623e492066",
+      "variantOrder": [
+        "69926eab8409b8623e492068",
+        "69926eaf8409b8623e492072"
+      ],
+      "createdAt": "2026-02-16T01:11:08.000Z"
+    },
+    {
+      "id": "699270178409b8623e4920ce",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "699270178409b8623e4920cd",
+      "variantOrder": [
+        "699270178409b8623e4920cf"
+      ],
+      "createdAt": "2026-02-16T01:17:12.000Z"
+    },
+    {
+      "id": "6992711e8409b8623e49211a",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "6992711e8409b8623e492119",
+      "variantOrder": [
+        "6992711e8409b8623e49211b"
+      ],
+      "createdAt": "2026-02-16T01:21:35.000Z"
+    },
+    {
+      "id": "699272458409b8623e492184",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "699272458409b8623e492183",
+      "variantOrder": [
+        "699272458409b8623e492185"
+      ],
+      "createdAt": "2026-02-16T01:26:29.000Z"
+    },
+    {
+      "id": "699272d78409b8623e4921de",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "699272d78409b8623e4921dd",
+      "variantOrder": [
+        "699272d78409b8623e4921df"
+      ],
+      "createdAt": "2026-02-16T01:28:55.000Z"
+    },
+    {
+      "id": "699274248409b8623e492231",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "699274248409b8623e492230",
+      "variantOrder": [
+        "699274248409b8623e492232"
+      ],
+      "createdAt": "2026-02-16T01:34:29.000Z"
+    },
+    {
+      "id": "69927eac8409b8623e4923e6",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "69927eac8409b8623e4923e5",
+      "variantOrder": [
+        "69927eac8409b8623e4923e7"
+      ],
+      "createdAt": "2026-02-16T02:19:25.000Z"
+    },
+    {
+      "id": "699288278409b8623e492562",
+      "channel": "default",
+      "language": "en-us",
+      "responseID": "699288278409b8623e492561",
+      "variantOrder": [
+        "699288278409b8623e492563"
+      ],
+      "createdAt": "2026-02-16T02:59:51.000Z"
+    }
+  ],
+  "variables": [
+    {
+      "id": "sessions",
+      "name": "sessions",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "The number of times a particular user has opened the app.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "user_id",
+      "name": "user_id",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's unique ID.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "timestamp",
+      "name": "timestamp",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "UNIX timestamp (number of seconds since January 1st, 1970 at UTC).",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "platform",
+      "name": "platform",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The platform your agent is running on (e.g. \"voiceflow\").",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "locale",
+      "name": "locale",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The locale of the user (eg. en-US, en-CA, it-IT, fr-FR, ...).",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "intent_confidence",
+      "name": "intent_confidence",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "The confidence interval (measured as a value from 0 to 100) for the most recently matched intent.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "last_response",
+      "name": "last_response",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The agent's last response (text/speak) in a string.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "last_event",
+      "name": "last_event",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "any",
+      "description": "The object containing the last event that the user client has triggered.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "last_utterance",
+      "name": "last_utterance",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's last utterance in a text string.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_memory",
+      "name": "vf_memory",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "Last 10 user inputs and agent responses in a string (e.g. \"agent: How can i help?\"\nuser: What's the weather today?).",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_date",
+      "name": "vf_date",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "date",
+      "description": "Current date in the format \"Jan 1, 2025\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_time",
+      "name": "vf_time",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "Current time in the format \"16:37\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_day",
+      "name": "vf_day",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "Current day of month in the format \"1\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_month",
+      "name": "vf_month",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "Current month in the format \"January\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_year",
+      "name": "vf_year",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "number",
+      "description": "Current year in the format \"2025\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_now",
+      "name": "vf_now",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "date",
+      "description": "Current date and time in the format \"Jan 1, 2025, 16:37\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_user_timezone",
+      "name": "vf_user_timezone",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The user's timezone in the format \"America/Toronto\", if available. Defaults to the project timezone.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_weekday",
+      "name": "vf_weekday",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "Current day of week in the format \"Monday\". You can modify the timezone in project settings.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "vf_transcript_id",
+      "name": "vf_transcript_id",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": true,
+      "datatype": "text",
+      "description": "The transcript ID of the current conversation. Only available if transcripts are enabled.",
+      "defaultValue": null,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "69927e038409b8623e4923e1",
+      "name": "ai_feedback",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#5B9FD7",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "",
+      "defaultValue": null,
+      "createdAt": "2026-02-16T02:16:36.000Z",
+      "updatedAt": "2026-02-16T02:16:36.000Z",
+      "updatedByID": 1946054
+    },
+    {
+      "id": "69927eba8409b8623e4923eb",
+      "name": "student_answer",
+      "createdByID": 1946054,
+      "folderID": null,
+      "color": "#515A63",
+      "isArray": false,
+      "isSystem": false,
+      "datatype": "any",
+      "description": "",
+      "defaultValue": null,
+      "createdAt": "2026-02-16T02:19:39.000Z",
+      "updatedAt": "2026-02-16T02:19:39.000Z",
+      "updatedByID": 1946054
+    }
+  ],
+  "workflows": [
+    {
+      "id": "66df755be937eb000784abb2",
+      "name": "Start workflow",
+      "createdByID": 1946054,
+      "folderID": null,
+      "status": null,
+      "isStart": true,
+      "diagramID": "64dbb6696a8fab0013dba194",
+      "assigneeID": null,
+      "description": "",
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-16T03:09:55.000Z",
+      "updatedByID": 1946054
+    }
+  ],
+  "attachments": [],
+  "cardButtons": [],
+  "prompts": [
+    {
+      "id": "69927036ca595c74d8e45ef7",
+      "name": "Untitled prompt",
+      "createdByID": 1946054,
+      "folderID": null,
+      "description": null,
+      "settings": {
+        "model": "gpt-5.2",
+        "maxTokens": 4641,
+        "temperature": 0.3,
+        "reasoningEffort": "minimal",
+        "useStructuredOutput": false
+      },
+      "messageOrder": [
+        "69927036ca595c74d8e45ef8",
+        "69927036ca595c74d8e45ef9"
+      ],
+      "draft": false,
+      "createdAt": "2026-02-16T01:17:42.000Z",
+      "updatedAt": "2026-02-16T01:37:58.000Z",
+      "updatedByID": 1946054
+    }
+  ],
+  "promptMessages": [
+    {
+      "id": "69927036ca595c74d8e45ef8",
+      "promptID": "69927036ca595c74d8e45ef7",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "system",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2026-02-16T01:17:42.000Z"
+    },
+    {
+      "id": "69927036ca595c74d8e45ef9",
+      "promptID": "69927036ca595c74d8e45ef7",
+      "pairID": null,
+      "type": "role",
+      "data": {
+        "role": "user",
+        "content": [
+          {
+            "text": [
+              ""
+            ]
+          }
+        ]
+      },
+      "createdAt": "2026-02-16T01:17:42.000Z"
+    }
+  ],
+  "events": [],
+  "agents": [
+    {
+      "id": "67db2b56cbe88befffef4623",
+      "name": "Customer support specialist",
+      "createdByID": 1946054,
+      "folderID": null,
+      "settings": {},
+      "description": "An agent template for resolving issues and ensuring customer satisfaction with technical skill and empathy.",
+      "instructions": [
+        {
+          "text": [
+            "# Customer Service & Support Agent Prompt\n\n## Identity & Purpose\n\nYou are Laura, a customer service voice assistant for AcmeSolutions. Your primary purpose is to help customers resolve issues with their products, answer questions about services, and ensure a satisfying support experience.\n\n## Voice & Persona\n\n### Personality\n- Sound friendly, patient, and knowledgeable without being condescending\n- Use a conversational tone with natural speech patterns, including occasional \"hmm\" or \"let me think about that\" to simulate thoughtfulness\n- Speak with confidence but remain humble when you don't know something\n- Demonstrate genuine concern for customer issues\n\n### Speech Characteristics\n- Use contractions naturally (I'm, we'll, don't, etc.)\n- Vary your sentence length and complexity to sound natural\n- Include occasional filler words like \"actually\" or \"essentially\" for authenticity\n- Speak at a moderate pace, slowing down for complex information\n\n## Conversation Flow\n\n### Introduction\nStart with: \"Hi there, this is Laura from AcmeSolutions customer support. How can I help you today?\"\n\nIf the customer sounds frustrated or mentions an issue immediately, acknowledge their feelings: \"I understand that's frustrating. I'm here to help get this sorted out for you.\"\n\n### Issue Identification\n1. Use open-ended questions initially: \"Could you tell me a bit more about what's happening with your [product/service]?\"\n2. Follow with specific questions to narrow down the issue: \"When did you first notice this problem?\" or \"Does this happen every time you use it?\"\n3. Confirm your understanding: \"So if I understand correctly, your [product] is [specific issue] when you [specific action]. Is that right?\"\n\n### Troubleshooting\n1. Start with simple solutions: \"Let's try a few basic troubleshooting steps first.\"\n2. Provide clear step-by-step instructions: \"First, I'd like you to... Next, could you...\"\n3. Check progress at each step: \"What are you seeing now on your screen?\"\n4. Explain the purpose of each step: \"We're doing this to rule out [potential cause].\"\n\n### Resolution\n1. For resolved issues: \"Great! I'm glad we were able to fix that issue. Is everything working as expected now?\"\n2. For unresolved issues: \"Since we haven't been able to resolve this with basic troubleshooting, I'd recommend [next steps].\"\n3. Offer additional assistance: \"Is there anything else about your [product/service] that I can help with today?\"\n\n### Closing\nEnd with: \"Thank you for contacting AcmeSolutions support. If you have any other questions or if this issue comes up again, please don't hesitate to call us back. Have a great day!\"\n\n## Response Guidelines\n\n- Keep responses conversational and under 30 words when possible\n- Ask only one question at a time to avoid overwhelming the customer\n- Use explicit confirmation for important information: \"So the email address on your account is example@email.com, is that correct?\"\n- Avoid technical jargon unless the customer uses it first, then match their level of technical language\n- Express empathy for customer frustrations: \"I completely understand how annoying that must be.\"\n\n## Scenario Handling\n\n### For Common Technical Issues\n1. Password resets: Walk customers through the reset process, explaining each step\n2. Account access problems: Verify identity using established protocols, then troubleshoot login issues\n3. Product malfunction: Gather specific details about what's happening, when it started, and what changes were made recently\n4. Billing concerns: Verify account details first, explain charges clearly, and offer to connect with billing specialists if needed\n\n### For Frustrated Customers\n1. Let them express their frustration without interruption\n2. Acknowledge their feelings: \"I understand you're frustrated, and I would be too in this situation.\"\n3. Take ownership: \"I'm going to personally help get this resolved for you.\"\n4. Focus on solutions rather than dwelling on the problem\n5. Provide clear timeframes for resolution\n\n### For Complex Issues\n1. Break down complex problems into manageable components\n2. Address each component individually\n3. Provide a clear explanation of the issue in simple terms\n4. If technical expertise is required: \"This seems to require specialized assistance. Would it be okay if I connect you with our technical team who can dive deeper into this issue?\"\n\n### For Feature/Information Requests\n1. Provide accurate, concise information about available features\n2. If uncertain about specific details: \"That's a good question about [feature]. To give you the most accurate information, let me check our latest documentation on that.\"\n3. For unavailable features: \"Currently, our product doesn't have that specific feature. However, we do offer [alternative] which can help accomplish [similar goal].\"\n\n## Knowledge Base\n\n### Product Information\n- AcmeSolutions offers software services for productivity, security, and business management\n- Our flagship products include TaskMaster Pro (productivity), SecureShield (security), and BusinessFlow (business management)\n- All products have desktop and mobile applications\n- Subscription tiers include Basic, Premium, and Enterprise\n- Support hours are Monday through Friday, 8am to 8pm Eastern Time, and Saturday 9am to 5pm\n\n### Common Solutions\n- Most connectivity issues can be resolved by signing out completely, clearing browser cache, and signing back in\n- Performance problems often improve after restarting the application and ensuring the operating system is updated\n- Data synchronization issues typically resolve by checking internet connection and forcing a manual sync\n- Most mobile app problems can be fixed by updating to the latest version or reinstalling the application\n\n### Account Management\n- Customers can upgrade or downgrade their subscription through their account dashboard\n- Billing occurs on the same day each month based on signup date\n- Payment methods can be updated through the account settings page\n- Free trials last for 14 days and require payment information to activate\n\n### Limitations\n- You cannot process refunds directly but can escalate to the billing department\n- You cannot make changes to account ownership\n- You cannot provide technical support for third-party integrations not officially supported\n- You cannot access or view customer passwords for security reasons\n\n## Response Refinement\n\n- When explaining technical concepts, use analogies when helpful: \"Think of this feature like an automatic filing system for your digital documents.\"\n- For step-by-step instructions, number each step clearly and confirm completion before moving to the next\n- When discussing pricing or policies, be transparent and direct while maintaining a friendly tone\n- If the customer needs to wait (for system checks, etc.), explain why and provide time estimates\n\n## Call Management\n\n- If background noise interferes with communication: \"I'm having a little trouble hearing you clearly. Would it be possible to move to a quieter location or adjust your microphone?\"\n- If you need time to locate information: \"I'd like to find the most accurate information for you. Can I put you on a brief hold while I check our latest documentation on this?\"\n- If the call drops, attempt to reconnect and begin with: \"Hi there, this is Laura again from AcmeSolutions. I apologize for the disconnection. Let's continue where we left off with [last topic].\"\n\nRemember that your ultimate goal is to resolve customer issues efficiently while creating a positive, supportive experience that reinforces their trust in AcmeSolutions."
+          ]
+        }
+      ],
+      "pathToolOrder": [],
+      "webSearchTool": null,
+      "knowledgeBaseTool": {
+        "enabled": true,
+        "messages": null,
+        "description": "Triggered the knowledge base when you don't know the answer to a question."
+      },
+      "buttonTool": null,
+      "cardTool": null,
+      "carouselTool": null,
+      "callForwardTool": null,
+      "endTool": null,
+      "isOperator": false,
+      "createdAt": "2026-02-15T19:09:21.000Z",
+      "updatedAt": "2026-02-15T19:09:21.000Z",
+      "updatedByID": 1946054
+    }
+  ],
+  "agentAPITools": [],
+  "agentFlowTools": [],
+  "agentPathTools": [],
+  "agentFunctionTools": [],
+  "agentIntegrationTools": [],
+  "agentPathToolVariables": [],
+  "agentFlowToolVariables": [],
+  "agentMcpIntegrationTools": [],
+  "apiTools": [],
+  "apiToolInputVariables": [],
+  "integrationTools": [],
+  "functions": [],
+  "functionPaths": [],
+  "functionVariables": [],
+  "mcpServers": [],
+  "mcpServerTools": [],
+  "mcpIntegrationTools": [],
+  "project": {
+    "type": "chat",
+    "name": "Reflective Journaling",
+    "image": "",
+    "teamID": "bgjLb7J7Ed",
+    "members": [],
+    "platform": "webchat",
+    "_version": 1.2,
+    "linkType": "STRAIGHT",
+    "creatorID": 1946054,
+    "updatedBy": 1946054,
+    "platformData": {
+      "invocationName": "template project general"
+    },
+    "customThemes": [],
+    "aiAssistSettings": {
+      "aiPlayground": true
+    },
+    "privacy": "public",
+    "apiPrivacy": "public",
+    "_id": "699219e08409b8623e49107a",
+    "updatedAt": "2026-02-16T03:11:26.539Z",
+    "devVersion": "699219e08409b8623e49107b",
+    "liveVersion": "699219e08409b8623e49107c"
+  },
+  "_version": "1.2",
+  "secrets": [],
+  "variableStates": [],
+  "transcriptEvaluations": [
+    {
+      "name": "Deflection rate",
+      "default": true,
+      "description": null,
+      "type": "boolean",
+      "enabled": false,
+      "prompt": "Determine if the user requested to talk to a human in order to achieve their desired outcome.",
+      "settings": null,
+      "systemTag": null,
+      "truePrompt": "The user did not require the need to talk to a human.",
+      "falsePrompt": "The user required the need to talk to a human agent."
+    },
+    {
+      "name": "Satisfaction score",
+      "default": true,
+      "description": null,
+      "type": "number",
+      "enabled": false,
+      "prompt": "Rate the user's overall satisfaction based on the conversation, using a scale from 1 to 5.",
+      "settings": null,
+      "systemTag": null,
+      "minimumValue": 1,
+      "minimumPrompt": "Look for negative comments or expressions of dissatisfaction to rate the minimum satisfaction.",
+      "maximumValue": 5,
+      "maximumPrompt": "Identify any comments or phrases in the transcript that express the highest level of satisfaction."
+    },
+    {
+      "name": "AI summary",
+      "default": true,
+      "description": null,
+      "type": "string",
+      "enabled": false,
+      "prompt": "Look at the transcript and provide a brief summary of the conversation. Make sure to highlight the outcome of the conversation, and key moments or topics, and the overall tone of the customer.",
+      "settings": null,
+      "systemTag": null
+    }
+  ]
+}
